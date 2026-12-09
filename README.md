@@ -17,6 +17,10 @@ or open `index.html` directly.
 - Contact address: `CONTACT_EMAIL` at the top of `js/main.js`
 - Logo and integration icons: `assets/`
 
+## Change log
+
+All changes are recorded in [docs/CHANGELOG.md](docs/CHANGELOG.md). Add an entry with every change.
+
 ## Add the next solution
 
 Duplicate the `#solutions` section in `index.html`, add its keys to both languages in `js/i18n.js`.
