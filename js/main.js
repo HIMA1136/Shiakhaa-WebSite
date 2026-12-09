@@ -1,5 +1,5 @@
 (function () {
-  var CONTACT_EMAIL = "hello@shaikhaa.com";
+  var CONTACT_EMAIL = "Info@shaikhaa.com";
   var KEY = "shaikhaa-lang";
   var html = document.documentElement;
   var langBtn = document.getElementById("langBtn");
