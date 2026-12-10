@@ -8,6 +8,12 @@ Every change made to the site is recorded here, newest first. Each entry says wh
 
 ## 2026-12-10
 
+### Policy and FAQ pages (privacy, pricing, FAQ)
+- **Where:** `privacy-policy/index.html`, `pricing-policy/index.html`, `faq/index.html` (new), `css/legal.css`, `js/legal.js` (new); footer links in `index.html`; `foot.*` keys in `js/i18n.js`
+- **Routes:** `/privacy-policy/`, `/pricing-policy/`, `/faq/` (each is a folder with `index.html`, so GitHub Pages serves them without a build step).
+- **Effect:** bilingual pages (English / Arabic with RTL) sharing the site header and footer; footer on every page links to all three. Privacy policy text was supplied by the owner (Arabic) with an English translation. The pricing policy deliberately lists no prices: it points to the Salla app store listing.
+- **Why:** public URLs needed for the Salla app listing (privacy policy, FAQ link) and to explain billing.
+
 ### Contact email set to Info@shaikhaa.com
 - **Where:** `js/main.js` (`CONTACT_EMAIL`)
 - **Effect:** the email shown in the Contact section, its `mailto:` link and the contact form's recipient now use `Info@shaikhaa.com`.

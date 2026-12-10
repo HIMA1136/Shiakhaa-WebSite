@@ -43,7 +43,7 @@ window.I18N = {
     "ct.eyebrow":"Contact","ct.title":"Let's talk about your business","ct.sub":"Questions about Shaikhaa Sync, or a custom idea? Send a short note and we will get back to you.",
     "ct.name":"Your name","ct.email":"Email","ct.type":"I'm interested in","ct.o1":"Shaikhaa Sync","ct.o2":"A custom solution","ct.o3":"Something else","ct.msg":"How can we help?","ct.send":"Send message",
     "ct.fill":"Please fill in all fields.","ct.opening":"Opening your email app…",
-    "foot.tag":"Smart solutions that remove manual work.","foot.rights":"All rights reserved."
+    "foot.tag":"Smart solutions that remove manual work.","foot.faq":"FAQ","foot.pricing":"Pricing Policy","foot.privacy":"Privacy Policy","foot.rights":"All rights reserved."
   },
   ar: {
     "brand":"شيكها",
@@ -89,6 +89,6 @@ window.I18N = {
     "ct.eyebrow":"تواصل","ct.title":"لنتحدث عن عملك","ct.sub":"أسئلة عن شيكها للمزامنة، أو فكرة مخصصة؟ أرسل رسالة قصيرة وسنعاود الاتصال بك.",
     "ct.name":"اسمك","ct.email":"البريد الإلكتروني","ct.type":"مهتم بـ","ct.o1":"شيكها للمزامنة","ct.o2":"حل مخصص","ct.o3":"شيء آخر","ct.msg":"كيف يمكننا مساعدتك؟","ct.send":"إرسال الرسالة",
     "ct.fill":"يرجى تعبئة جميع الحقول.","ct.opening":"جارٍ فتح تطبيق البريد…",
-    "foot.tag":"حلول ذكية تُنهي العمل اليدوي.","foot.rights":"جميع الحقوق محفوظة."
+    "foot.tag":"حلول ذكية تُنهي العمل اليدوي.","foot.faq":"الأسئلة الشائعة","foot.pricing":"سياسة الأسعار","foot.privacy":"سياسة الخصوصية","foot.rights":"جميع الحقوق محفوظة."
   }
 };

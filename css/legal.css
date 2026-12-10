@@ -1,0 +1,14 @@
+.legal{padding:56px 0 80px;background:var(--alt)}
+.legal__card{width:min(820px,100% - 40px);margin-inline:auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(24px,5vw,56px)}
+.legal h1{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:.3em}
+.legal h2{font-size:1.25rem;margin:1.8em 0 .5em}
+.legal ol,.legal ul{margin:0 0 1em;padding-inline-start:1.4em}
+.legal h3{font-size:1.02rem;margin:1.2em 0 .4em}
+.legal .faq__list{margin-top:1.2em}
+.legal li{margin-bottom:.4em}
+.legal .updated{color:var(--muted);font-size:.92rem}
+.legal a{color:var(--blue)}
+[data-lang]{display:none}
+html[lang="en"] [data-lang="en"],html[lang="ar"] [data-lang="ar"]{display:block}
+html[lang="en"] span[data-lang="en"],html[lang="ar"] span[data-lang="ar"]{display:inline}
+.footer .foot-link{color:#cfe0f7;text-decoration:underline;text-underline-offset:3px;font-size:.92rem}.footer .foot-link:hover{color:#fff}
